@@ -1,0 +1,8 @@
+{
+  "name": "LensCast",
+  "description": "Seamless local photo casting and viewing from your Mobile device to Google TV over Wi-Fi, without cloud, bluetooth, or hotspot configuration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
